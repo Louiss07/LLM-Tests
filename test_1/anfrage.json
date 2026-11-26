@@ -1,0 +1,8 @@
+{
+    "model": "gemma3:4b",
+    "prompt": "Nenne drei Gemüsesorten, die im November Saison haben.",
+    "stream": false,
+    "options": {
+        "temperature": 0.2
+    }
+}
